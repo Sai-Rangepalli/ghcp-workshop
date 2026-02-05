@@ -1,0 +1,18 @@
+# Security-Enhanced NBA Backend API Dependencies
+
+# Core Flask framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# CORS support
+Flask-CORS==4.0.0
+
+# Rate limiting and security
+Flask-Limiter==3.5.0
+
+# Additional recommended security packages
+flask-talisman==1.1.0  # HTTPS and security headers
+python-dotenv==1.0.0   # Environment variable management
+
+# Original dependencies
+# (keep existing if already in use)
